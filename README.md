@@ -1,4 +1,4 @@
-## Hi there 👋
+## These are just my random collections of things I have tried along my appsec and AI journey, the code probably isn't great, but I don't code full time. I like to POC the ideas I have
 
 <!--
 **ShiftLeftSec/ShiftLeftSec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
